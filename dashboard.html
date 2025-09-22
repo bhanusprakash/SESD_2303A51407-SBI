@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SBI Online - Dashboard</title>
+  <style>
+    body {font-family: Arial, sans-serif; background: #f0f2f5; margin:0;}
+    header {
+      background: #1a237e; color: white; padding: 15px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    nav a {color: white; margin-left: 15px; text-decoration: none;}
+    nav a:hover {text-decoration: underline;}
+    .account-summary {
+      width: 400px; margin: 50px auto; padding: 20px;
+      background: white; border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+    h3 {color: #1a237e;}
+  </style>
+</head>
+<body>
+  <header>
+    <h2>SBI Dashboard</h2>
+    <nav>
+      <a href="dashboard.html">Home</a>
+      <a href="statement.html">Bank Statement</a>
+      <a href="index.html" onclick="logoutUser()">Logout</a>
+    </nav>
+  </header>
+
+  <div class="account-summary">
+    <h3>Account Summary</h3>
+    <p><b>Account Holder:</b> John Doe</p>
+    <p><b>Account No:</b> 12345678901</p>
+    <p><b>Balance:</b> ₹ 1,25,340.50</p>
+  </div>
+
+  <script>
+    function logoutUser() {
+      alert("You have been logged out.");
+    }
+  </script>
+</body>
+</html>

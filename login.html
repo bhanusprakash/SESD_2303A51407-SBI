@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SBI Online - Login</title>
+  <style>
+    body {font-family: Arial, sans-serif; background: #f0f2f5;}
+    .login-container {
+      width: 300px; margin: 80px auto; padding: 25px;
+      background: white; border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+    .login-container h1 {text-align: center; color: #1a237e;}
+    input, button {
+      width: 100%; padding: 10px; margin: 8px 0;
+      border-radius: 5px; border: 1px solid #ccc;
+    }
+    button {
+      background: #1a237e; color: white; border: none; cursor: pointer;
+    }
+    button:hover {background: #0d47a1;}
+    .note {font-size: 12px; color: gray; text-align: center;}
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h1>SBI Online</h1>
+    <form onsubmit="return loginUser(event)">
+      <label>User ID</label>
+      <input type="text" id="username" required>
+      <label>Password</label>
+      <input type="password" id="password" required>
+      <button type="submit">Login</button>
+    </form>
+    <p class="note">⚠ Do not share your login details.</p>
+  </div>
+
+  <script>
+    function loginUser(event) {
+      event.preventDefault();
+      let user = document.getElementById("username").value;
+      let pass = document.getElementById("password").value;
+
+      if (user === "sbiuser" && pass === "password123") {
+        window.location.href = "dashboard.html";
+      } else {
+        alert("Invalid Credentials!");
+      }
+    }
+  </script>
+</body>
+</html>
